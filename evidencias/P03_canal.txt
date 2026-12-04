@@ -1,0 +1,10 @@
+Fuente: configuración y formulario de la réplica y citas_access_2026-08.log.
+La configuración local declaraba HTTP sin redirección a HTTPS ni HSTS. El formulario utilizaba GET con destino HTTP.
+Entradas en el registro: 9064
+Solicitudes a la ruta de citas: 4918
+Solicitudes con datos en la URL del formulario: 3850
+Solicitudes con DNI: 3850
+Solicitudes con motivo de consulta: 3850
+Solicitudes con especialidad Psiquiatría: 334
+Solicitudes distintas con datos personales o de salud en la URL: 3850
+Las coincidencias se superponen y se contaron por solicitud.

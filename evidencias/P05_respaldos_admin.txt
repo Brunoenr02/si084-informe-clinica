@@ -1,0 +1,8 @@
+Fuente: inventario_respaldos.csv, usuarios_admin.csv y revisión estática de la réplica.
+Respaldos y copias: 5. En raíz web: 4. Sin cifrar: 5. Sin prueba de restauración: 3.
+Respaldos distintos con excepción: 5.
+La configuración habilitaba el listado de respaldos y publicaba una página del panel. No se solicitaron listados ni se descargaron copias.
+Cuentas administrativas: 6. Sin doble factor: 6. Genéricas: 3.
+Cuentas de personas cesadas: 1. Con acceso posterior al cese: 1.
+Cuenta cesada el 2026-05-31, con último acceso el 2026-08-14.
+Cuentas distintas con excepción: 6.

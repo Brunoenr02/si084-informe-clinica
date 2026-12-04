@@ -1,0 +1,7 @@
+Fuente: descripción y configuración de la réplica de pruebas, contrastadas con el acta de validación.
+Origen: restauracion completa de la base de produccion del 12/09/2026. Publicado desde: 12/09/2026.
+Pacientes: 12400. Resultados de laboratorio: 58230.
+Enmascaramiento: no. Autenticación declarada: ninguna.
+La configuración confirmó la ausencia del control de sesión en la réplica por revisión estática. No se consultaron órdenes.
+Excepciones: un entorno con dos condiciones concurrentes, copia de producción y ausencia de autenticación.
+El acta registró el apagado el 21/11/2026 y el borrado de la copia con acta firmada y verificada.

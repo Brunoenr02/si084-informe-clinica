@@ -1,0 +1,10 @@
+Fuente: cuentas_pacientes.csv y revisión de la página informativa del servicio de resultados.
+Cuentas: 12400
+Con contraseña inicial sin cambiar: 9796 (79.0 %)
+Con al menos 10 fallos seguidos: 57
+Con al menos 10 fallos seguidos y sin bloqueo: 57
+Máximo de fallos seguidos: 412
+Cuentas bloqueadas: 0
+Coinciden ambos criterios de excepción: 46
+Cuentas distintas con excepción: 9807
+El portal publicaba una regla predecible de formación de la contraseña inicial a partir de datos personales.

@@ -1,0 +1,10 @@
+Fuente: componentes_instalados.csv y referencia_vulnerabilidades.csv. Cruce de versiones según la referencia suministrada.
+Componentes: 7. Sin soporte: 2. Con vulnerabilidad conocida: 4. Con CVSS crítico: 2.
+php: fin de soporte 2022-11-28.
+nginx: fin de soporte 2022-05-24.
+wordpress: CVE-2022-21661, CVSS 7.5.
+wp-file-manager: CVE-2020-25213, CVSS 9.8.
+contact-form-7: CVE-2020-35489, CVSS 10.0.
+jquery: CVE-2020-11022, CVSS 6.1.
+Componentes distintos con excepción: 6.
+La referencia no documentó coincidencia para un componente. La comparación no certifica que esté libre de vulnerabilidades.

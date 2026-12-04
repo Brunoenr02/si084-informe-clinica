@@ -1,6 +1,6 @@
 # SI084 · Auditoría del canal digital de la Clínica Santa Lucía
 
-Este repositorio contiene las evidencias del examen práctico de la Unidad III de Auditoría de Sistemas. La versión de entrega está identificada por la etiqueta [`examen-u3`](https://github.com/Brunoenr02/si084-informe-clinica/tree/examen-u3).
+Este repositorio contiene las evidencias del examen práctico de la Unidad III de Auditoría de Sistemas. La rama `main` contiene las evidencias actualizadas. La etiqueta [`examen-u3`](https://github.com/Brunoenr02/si084-informe-clinica/tree/examen-u3) conserva la versión anterior.
 
 ## Evidencias
 
@@ -25,6 +25,6 @@ El [registro del sellado](evidencias/SELLADO.txt) contiene la fecha y hora. La t
 
 El [plan aprobado](documentos/PLAN-APROBADO.md) define los criterios y las excepciones del programa. El [acta de validación](documentos/ACTA-DE-VALIDACION.md) y la [nota de campo](documentos/NOTA-DE-CAMPO.md) documentan las respuestas de la administración y las limitaciones del trabajo.
 
-Las evidencias combinan recuentos de los archivos suministrados con revisiones estáticas. Las comprobaciones HTTP de la réplica quedaron sin ejecutar. El repositorio público incluye inventarios de referencia y una copia parcial de la infraestructura. La réplica completa, los registros detallados y los respaldos se conservan en el paquete local del caso.
+Las evidencias combinan recuentos de los archivos suministrados, revisión de configuración y comprobaciones HTTP de la página informativa, el formulario de citas, la ficha del entorno de pruebas y la pantalla de inicio de sesión administrativa. El acceso a órdenes ajenas y la exposición de respaldos se documentaron mediante revisión de configuración y registros disponibles. El repositorio público incluye inventarios de referencia y una copia parcial de la infraestructura. La réplica completa, los registros detallados y los respaldos se conservan en el paquete local del caso.
 
 Las respuestas se redactaron en la plantilla de Word y se exportaron a PDF. El PDF es el archivo de entrega para el Aula Virtual.

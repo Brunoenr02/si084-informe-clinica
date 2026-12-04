@@ -5,3 +5,4 @@ Enmascaramiento: no. Autenticación declarada: ninguna.
 La configuración confirmó la ausencia del control de sesión en la réplica por revisión estática. No se consultaron órdenes.
 Excepciones: un entorno con dos condiciones concurrentes, copia de producción y ausencia de autenticación.
 El acta registró el apagado el 21/11/2026 y el borrado de la copia con acta firmada y verificada.
+Comprobación en la réplica: el estado del entorno respondió HTTP 200 y declaró 12400 pacientes y 58230 resultados sin enmascarar. La revisión del acceso a resultados siguió siendo estática.

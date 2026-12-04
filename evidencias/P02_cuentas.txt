@@ -8,3 +8,4 @@ Cuentas bloqueadas: 0
 Coinciden ambos criterios de excepción: 46
 Cuentas distintas con excepción: 9807
 El portal publicaba una regla predecible de formación de la contraseña inicial a partir de datos personales.
+Comprobación en la réplica: la página informativa respondió HTTP 200 y confirmó que el portal describía la contraseña inicial.

@@ -6,3 +6,4 @@ Cuentas administrativas: 6. Sin doble factor: 6. Genéricas: 3.
 Cuentas de personas cesadas: 1. Con acceso posterior al cese: 1.
 Cuenta cesada el 2026-05-31, con último acceso el 2026-08-14.
 Cuentas distintas con excepción: 6.
+Comprobación en la réplica: la pantalla de inicio de sesión administrativa respondió HTTP 200. El código solo acredita la disponibilidad de esa pantalla. La exposición de respaldos se examinó mediante configuración e inventario.

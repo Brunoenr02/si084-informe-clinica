@@ -8,3 +8,4 @@ Solicitudes con motivo de consulta: 3850
 Solicitudes con especialidad Psiquiatría: 334
 Solicitudes distintas con datos personales o de salud en la URL: 3850
 Las coincidencias se superponen y se contaron por solicitud.
+Comprobación en la réplica: la página de citas respondió HTTP 200, sin Location ni Strict-Transport-Security. El formulario respondió HTTP 200 y confirmó GET con destino HTTP. Compose publicó únicamente HTTP para el portal.

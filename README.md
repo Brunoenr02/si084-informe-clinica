@@ -1,6 +1,6 @@
 # SI084 · Auditoría del canal digital de la Clínica Santa Lucía
 
-Este repositorio contiene las evidencias del examen práctico de la Unidad III de Auditoría de Sistemas. La rama `main` contiene las evidencias actualizadas. La etiqueta [`examen-u3`](https://github.com/Brunoenr02/si084-informe-clinica/tree/examen-u3) conserva la versión anterior.
+Este repositorio contiene las evidencias del examen práctico de la Unidad III de Auditoría de Sistemas. La rama `main` contiene las evidencias actualizadas. La etiqueta [`examen-u3`](https://github.com/Brunoenr02/si084-informe-clinica/tree/examen-u3) identifica la versión citada en la portada del informe.
 
 ## Evidencias
 

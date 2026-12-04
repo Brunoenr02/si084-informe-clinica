@@ -9,3 +9,4 @@ Solicitudes con especialidad Psiquiatría: 334
 Solicitudes distintas con datos personales o de salud en la URL: 3850
 Las coincidencias se superponen y se contaron por solicitud.
 Comprobación en la réplica: la página de citas respondió HTTP 200, sin Location ni Strict-Transport-Security. El formulario respondió HTTP 200 y confirmó GET con destino HTTP. Compose publicó únicamente HTTP para el portal.
+Prueba HTTPS en 127.0.0.1:8443: curl devolvió HTTP 000 y código de salida 7. La conexión no se estableció y no hubo respuesta HTTP.
